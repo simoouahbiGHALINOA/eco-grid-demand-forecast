@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-grid-demand-forecast",
+  "iv": "CbV_j0Ta5wTnmOAh",
+  "authTag": "PsXZmmKHwkDasLaQFDzFiQ",
+  "ciphertext": "vsQVeJoGuuQhMpL-hWojEQk7E--OnRurRApWFfVfHh860qJQIzj9iRcn6CsAXdknsk7mR4W9nFkWLJB0Fu9NERw7C5wLXaIiySICTe3DGE8X6jIIU9lg_v3Z1HShwo5ghH8uibs10OA43dlqjpEonx9aBtucEvfQSufevSyIl15Xs1bZfL_nwuN6Sp3Lg8A7JgNFZGiS4STRDhw_PoVFhzaSkFxUPPcqiDZlG40TNF3GEF15oBPDv02OQhYEwTBRR-4cGiR4enFdwMJOW-GfouTIZ2AtB26n0fS-RK71zAN8gd7iz3aU0n-OsOog4PMbJVwtCqZrjSzg9Of-kPz5gEzTZkzpZ3NvgZPIB3HKIr8nxbjBI1pwev3u_OIuy27LXADEdK65M9z80vJTHZk2RYVb6M1k9KL7AvV8fm1F6BCLK72UaUnGSGW5IVYAqpLBm-rGVbz0qeijbvUZ1y4_yaXCOq-tlUZQSlCLpqYEB4Cg9zOpfKM_wTgvithSASD6N_jwcL7T-oxrNzvJF0KlOrA4XFzoSpunqvp6xure1FoUUBLRtNiSrB7kKTbCRpaBXEs9CQgXGHROmdEuFI_JjOED5IKxQVHqIE-Ut1RXd-21U2erbMWeBZxboAceSNdzS_0plZfcOgTo5sflD9wlnzetq3LR7loPFSKKKNpyE5JpgEeWyrBuiH-7CLn9UHr_7vxVyvae4B2PFD2dTIZ3figOmniTtuzBUGV-NGljJ2Xy7y2kBiI-EeqQLgoQTA",
+  "encryptedAt": "2026-12-11T07:58:14.554Z"
+}

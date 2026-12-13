@@ -58,3 +58,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-grid-demand-forecast) | [README](https://github.com/simoouahbiGHALINOA/eco-grid-demand-forecast#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-grid-demand-forecast/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Grid Demand Forecast** - Go least-cost generation allocation planner for a stated load
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-grid-demand-forecast/](https://simoouahbighalinoa.github.io/eco-grid-demand-forecast/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->

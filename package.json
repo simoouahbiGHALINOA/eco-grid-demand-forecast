@@ -1,5 +1,5 @@
 {
-  "name": "eco-grid-demand-forecast",
+  "name": "@eco/grid-demand-forecast",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
